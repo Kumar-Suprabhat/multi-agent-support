@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="460" viewBox="0 0 780 460" role="img"><rect width="780" height="460" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="32" font-family="Segoe UI, sans-serif" font-size="20" fill="#111827" font-weight="700">Where accuracy and cost land</text>
+<text x="28" y="54" font-family="Segoe UI, sans-serif" font-size="13" fill="#4b5563">Higher is more tasks solved. Left is cheaper. A larger dot is a slower conversation.</text>
+<rect x="78" y="86" width="422" height="274" fill="#fafafa" stroke="#e5e7eb"/>
+<line x1="108" y1="86" x2="108" y2="360" stroke="#e5e7eb"/>
+<text x="92" y="378" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">$0.06</text>
+<line x1="229" y1="86" x2="229" y2="360" stroke="#e5e7eb"/>
+<text x="213" y="378" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">$0.08</text>
+<line x1="349" y1="86" x2="349" y2="360" stroke="#e5e7eb"/>
+<text x="333" y="378" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">$0.10</text>
+<line x1="470" y1="86" x2="470" y2="360" stroke="#e5e7eb"/>
+<text x="454" y="378" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">$0.12</text>
+<line x1="78" y1="328" x2="500" y2="328" stroke="#e5e7eb"/>
+<text x="36" y="332" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">0.78</text>
+<line x1="78" y1="244" x2="500" y2="244" stroke="#e5e7eb"/>
+<text x="36" y="248" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">0.82</text>
+<line x1="78" y1="160" x2="500" y2="160" stroke="#e5e7eb"/>
+<text x="36" y="164" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">0.86</text>
+<text x="250" y="400" font-family="Segoe UI, sans-serif" font-size="13" fill="#374151">Cost per conversation</text>
+<text x="22" y="230" font-family="Segoe UI, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 22 230)">Tasks solved</text>
+<circle cx="153.7" cy="308.4" r="16.7" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="144" y="312" font-family="Segoe UI, sans-serif" font-size="12" fill="#ffffff" font-weight="700">C0</text>
+<circle cx="338.0" cy="289.9" r="25.9" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="328" y="294" font-family="Segoe UI, sans-serif" font-size="12" fill="#ffffff" font-weight="700">C1</text>
+<circle cx="400.6" cy="271.4" r="26.7" fill="#0891b2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="391" y="275" font-family="Segoe UI, sans-serif" font-size="12" fill="#ffffff" font-weight="700">C2</text>
+<circle cx="308.2" cy="142.0" r="23.9" fill="#15803d" stroke="#14532d" stroke-width="3"/>
+<text x="298" y="146" font-family="Segoe UI, sans-serif" font-size="12" fill="#ffffff" font-weight="700">C3</text>
+<text x="172" y="336" font-family="Segoe UI, sans-serif" font-size="12" fill="#111827" font-weight="700">90/114</text>
+<text x="360" y="326" font-family="Segoe UI, sans-serif" font-size="12" fill="#111827" font-weight="700">91/114</text>
+<text x="417" y="305" font-family="Segoe UI, sans-serif" font-size="12" fill="#111827" font-weight="700">92/114</text>
+<text x="300" y="106" font-family="Segoe UI, sans-serif" font-size="12" fill="#111827" font-weight="700">99/114</text>
+<text x="530" y="120" font-family="Segoe UI, sans-serif" font-size="14" fill="#111827" font-weight="700">Read it this way</text>
+<text x="530" y="146" font-family="Segoe UI, sans-serif" font-size="13" fill="#15803d" font-weight="700">The full system is</text>
+<text x="530" y="164" font-family="Segoe UI, sans-serif" font-size="13" fill="#15803d" font-weight="700">the highest dot.</text>
+<text x="530" y="196" font-family="Segoe UI, sans-serif" font-size="13" fill="#374151">It solved the most tasks.</text>
+<text x="530" y="300" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7280">Dot size = typical time</text>
+<text x="530" y="318" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7280">24s smallest, 38s largest</text>
+</svg>

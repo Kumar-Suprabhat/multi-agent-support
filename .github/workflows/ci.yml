@@ -1,0 +1,67 @@
+# Lint, unit tests and the free benchmark dry run on every push to main and every pull request.
+# No model key is needed: the dry run drives C2 and C3 through the real harness, MCP servers,
+# graph and tau2 grading on all 114 tasks, with the ground truth replayed in place of a model.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: postgres
+          # A throwaway container that exists only for this job, so the password is no secret.
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: support_agent
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d support_agent"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:ci-only-password@127.0.0.1:5432/support_agent
+      # The two tests that need a real Postgres run against the same service container.
+      POLICY_STORE_TEST_DATABASE_URL: postgresql://postgres:ci-only-password@127.0.0.1:5432/support_agent
+      PERSISTENCE_TEST_DATABASE_URL: postgresql://postgres:ci-only-password@127.0.0.1:5432/support_agent
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Enable pgvector
+        env:
+          PGPASSWORD: ci-only-password
+        run: psql -h 127.0.0.1 -U postgres -d support_agent -c "CREATE EXTENSION IF NOT EXISTS vector"
+
+      - name: Lint
+        run: uv run ruff check src eval tests ui
+
+      - name: Unit tests
+        run: uv run pytest -q
+
+      - name: Dry run C2 on all 114 tasks
+        run: uv run python -m eval.dry_run --config C2
+
+      - name: Dry run C3 on all 114 tasks
+        run: uv run python -m eval.dry_run --config C3

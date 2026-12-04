@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" role="img"><rect width="780" height="440" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="30" font-family="Segoe UI, sans-serif" font-size="20" fill="#111827" font-weight="700">What each added layer changed</text>
+<text x="28" y="52" font-family="Segoe UI, sans-serif" font-size="13" fill="#4b5563">100 means the same as the single agent. Above 100 is more.</text>
+<line x1="64" y1="315" x2="560" y2="315" stroke="#e5e7eb"/>
+<text x="28" y="319" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">80</text>
+<line x1="64" y1="265" x2="560" y2="265" stroke="#e5e7eb"/>
+<text x="28" y="269" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">100</text>
+<line x1="64" y1="215" x2="560" y2="215" stroke="#e5e7eb"/>
+<text x="28" y="219" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">120</text>
+<line x1="64" y1="165" x2="560" y2="165" stroke="#e5e7eb"/>
+<text x="28" y="169" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">140</text>
+<line x1="64" y1="115" x2="560" y2="115" stroke="#e5e7eb"/>
+<text x="28" y="119" font-family="Segoe UI, sans-serif" font-size="11" fill="#6b7280">160</text>
+<line x1="64" y1="78" x2="64" y2="340" stroke="#f3f4f6"/>
+<text x="56" y="364" font-family="Segoe UI, sans-serif" font-size="13" fill="#111827">C0</text>
+<line x1="229" y1="78" x2="229" y2="340" stroke="#f3f4f6"/>
+<text x="221" y="364" font-family="Segoe UI, sans-serif" font-size="13" fill="#111827">C1</text>
+<line x1="395" y1="78" x2="395" y2="340" stroke="#f3f4f6"/>
+<text x="387" y="364" font-family="Segoe UI, sans-serif" font-size="13" fill="#111827">C2</text>
+<line x1="560" y1="78" x2="560" y2="340" stroke="#f3f4f6"/>
+<text x="552" y="364" font-family="Segoe UI, sans-serif" font-size="13" fill="#111827" font-weight="700">C3</text>
+<polyline fill="none" stroke="#15803d" stroke-width="2.5" points="64.0,265.1 229.3,262.4 394.7,259.6 560.0,240.2"/>
+<circle cx="64.0" cy="265.1" r="4" fill="#15803d"/>
+<circle cx="229.3" cy="262.4" r="4" fill="#15803d"/>
+<circle cx="394.7" cy="259.6" r="4" fill="#15803d"/>
+<circle cx="560.0" cy="240.2" r="4" fill="#15803d"/>
+<rect x="590" y="100" width="14" height="4" fill="#15803d"/><text x="610" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#374151">Tasks solved</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="64.0,265.1 229.3,280.7 394.7,268.1 560.0,259.3"/>
+<circle cx="64.0" cy="265.1" r="4" fill="#2563eb"/>
+<circle cx="229.3" cy="280.7" r="4" fill="#2563eb"/>
+<circle cx="394.7" cy="268.1" r="4" fill="#2563eb"/>
+<circle cx="560.0" cy="259.3" r="4" fill="#2563eb"/>
+<rect x="590" y="128" width="14" height="4" fill="#2563eb"/><text x="610" y="138" font-family="Segoe UI, sans-serif" font-size="12" fill="#374151">Right tool arguments</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.5" points="64.0,265.1 229.3,152.3 394.7,113.9 560.0,170.5"/>
+<circle cx="64.0" cy="265.1" r="4" fill="#d97706"/>
+<circle cx="229.3" cy="152.3" r="4" fill="#d97706"/>
+<circle cx="394.7" cy="113.9" r="4" fill="#d97706"/>
+<circle cx="560.0" cy="170.5" r="4" fill="#d97706"/>
+<rect x="590" y="156" width="14" height="4" fill="#d97706"/><text x="610" y="166" font-family="Segoe UI, sans-serif" font-size="12" fill="#374151">Cost</text>
+<polyline fill="none" stroke="#64748b" stroke-width="2.5" points="64.0,265.1 229.3,128.2 394.7,116.7 560.0,157.3"/>
+<circle cx="64.0" cy="265.1" r="4" fill="#64748b"/>
+<circle cx="229.3" cy="128.2" r="4" fill="#64748b"/>
+<circle cx="394.7" cy="116.7" r="4" fill="#64748b"/>
+<circle cx="560.0" cy="157.3" r="4" fill="#64748b"/>
+<rect x="590" y="184" width="14" height="4" fill="#64748b"/><text x="610" y="194" font-family="Segoe UI, sans-serif" font-size="12" fill="#374151">Typical time</text>
+<text x="64" y="400" font-family="Segoe UI, sans-serif" font-size="13" fill="#374151">Cost and time peak at C2, then fall at C3.</text>
+</svg>

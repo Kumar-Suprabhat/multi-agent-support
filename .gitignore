@@ -1,0 +1,67 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Local model caches (fastembed / Hugging Face, if pointed at the repo)
+.cache/
+fastembed_cache/
+
+# Local tools, agent settings, and tau2 scratch output
+.tools/
+.claude/
+data/simulations/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*~
+*.swp
+
+# Local compose overrides; the committed file stays docker-compose.yml
+docker-compose.override.yml
+
+# Local analysis scratch: extracted transcripts used to grade reruns. The published
+# record is eval/results/, not this folder.
+experiments/
+
+# Local database dumps, if one is taken by hand.
+*.sqlite
+*.sqlite3
+*.db
+
+# Local working notes: the session handoff log and the file-by-file code map stay on this
+# machine. The public write-ups are README.md and report/.
+docs/STATE.md
+docs/code_understanding.md
+# Agent working files: the project rules for coding agents, the original spec and the session
+# plan stay on this machine.
+CLAUDE.md
+idea.md
+docs/session_plan.md
